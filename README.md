@@ -1,4 +1,4 @@
-# Banking Data Warehouse on Google BigQuery1
+# Banking Data Warehouse on Google BigQuery
 
 A layered data warehouse for a retail bank, built entirely in BigQuery SQL on the Berka Czech bank dataset: 8 related files and about 1 million transactions. It covers ingestion, cleaning, a star schema, partitioning and clustering, an incremental MERGE (upsert) with an audit trail, reporting views and data quality checks.
 
